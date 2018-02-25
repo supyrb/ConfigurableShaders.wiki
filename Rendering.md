@@ -22,16 +22,19 @@ Shader "ConfigurableShaders/Rendering"
 
 	SubShader
 	{
-		Tags { "RenderType"="Opaque" "Queue" = "Geometry" }
-		Cull [_Culling]
-		Offset [_Offset], [_Offset]
-		ZWrite [_ZWrite]
-		ZTest [_ZTest]
-		ColorMask [_ColorMask]
-
-		Pass
+		SubShader
 		{
-			...
+			Pass
+			{
+	      Tags { "RenderType"="Opaque" "Queue" = "Geometry" }
+	  		Cull [_Culling]
+	  		Offset [_Offset], [_Offset]
+	  		ZWrite [_ZWrite]
+	  		ZTest [_ZTest]
+	  		ColorMask [_ColorMask]
+
+				...
+			}
 		}
 	}
 }

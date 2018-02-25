@@ -25,8 +25,6 @@ Shader "ConfigurableShaders/Rendering"
 
 	SubShader
 	{
-		Tags { "RenderType"="Opaque" "Queue" = "Geometry" }
-
 		Stencil
 		{
 			Ref [_Stencil]
@@ -40,6 +38,8 @@ Shader "ConfigurableShaders/Rendering"
 
 		Pass
 		{
+			Tags { "RenderType"="Opaque" "Queue" = "Geometry" }
+			
 			...
 		}
 	}

@@ -1,8 +1,39 @@
-# Blending
+[Unity Manual](https://docs.unity3d.com/Manual/SL-Blend.html)
+
+![UI Blending shader inspector with dropdown enums](./images/uiBlendingShaderInspector.png)
+
+[Shader File](../blob/master/Assets/Shaders/ConfigurableUiBlending.shader)
+
+
+## Usage
+```
+Shader "ConfigurableShaders/UI Blending"
+{
+	Properties
+	{
+		...
+
+		[Enum(UnityEngine.Rendering.BlendMode)] _BlendSrc ("Blend mode Source", Int) = 2
+		[Enum(UnityEngine.Rendering.BlendMode)] _BlendDst ("Blend mode Destination", Int) = 2
+	}
+
+	SubShader
+	{
+		Pass
+		{
+      Tags
+			{ "Queue"="Transparent"	"RenderType"="Transparent"}
+			Blend [_BlendSrc] [_BlendDst]
+
+			...
+		}
+	}
+}
+```
 
 ## References
 
-[[Enum(UnityEngine.Rendering.BlendMode)]](https://docs.unity3d.com/ScriptReference/Rendering.BlendMode.html)
+[BlendMode](https://docs.unity3d.com/ScriptReference/Rendering.BlendMode.html)
 ```
 public enum BlendMode
 {
@@ -21,7 +52,7 @@ public enum BlendMode
 ```
 
 
-[[Enum(UnityEngine.Rendering.BlendOp)]](https://docs.unity3d.com/ScriptReference/Rendering.BlendOp.html) *(Mostly DX11.1 only)*
+[BlendOp](https://docs.unity3d.com/ScriptReference/Rendering.BlendOp.html) *(Mostly DX11.1 only)*
 ```
 public enum BlendOp
 {
