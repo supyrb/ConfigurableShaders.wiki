@@ -3,7 +3,6 @@
 Showing the possibilities of unity's enum attribute in shaders.
 
 ## Content
-* [Blending](./Blending)
-* [Culling](./Culling)
-* [RenderQueue](./RenderQueue)
+* [Rendering](./Rendering)
 * [Stencil](./Stencil)
+* [Blending](./Blending)
