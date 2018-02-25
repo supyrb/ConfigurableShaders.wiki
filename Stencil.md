@@ -7,32 +7,49 @@ Shaders can not only write in the color buffer (what the player sees) and the de
 
 ## Usage
 ```
-[Header(Stencil)]
-_Stencil ("Stencil ID [0;255]", Float) = 0
-_ReadMask ("ReadMask [0;255]", Int) = 255
-_WriteMask ("WriteMask [0;255]", Int) = 255
-[Enum(UnityEngine.Rendering.CompareFunction)] _StencilComp ("Stencil Comparison", Int) = 3
-[Enum(UnityEngine.Rendering.StencilOp)] _StencilOp ("Stencil Operation", Int) = 0
-[Enum(UnityEngine.Rendering.StencilOp)] _StencilFail ("Stencil Fail", Int) = 0
-[Enum(UnityEngine.Rendering.StencilOp)] _StencilZFail ("Stencil ZFail", Int) = 0
-
-...
-
-Stencil
+Shader "ConfigurableShaders/Rendering"
 {
-	Ref [_Stencil]
-	ReadMask [_ReadMask]
-	WriteMask [_WriteMask]
-	Comp [_StencilComp]
-	Pass [_StencilOp]
-	Fail [_StencilFail]
-	ZFail [_StencilZFail]
+	Properties
+	{		
+		...
+
+		[Header(Stencil)]
+		_Stencil ("Stencil ID [0;255]", Float) = 0
+		_ReadMask ("ReadMask [0;255]", Int) = 255
+		_WriteMask ("WriteMask [0;255]", Int) = 255
+		[Enum(UnityEngine.Rendering.CompareFunction)] _StencilComp ("Stencil Comparison", Int) = 3
+		[Enum(UnityEngine.Rendering.StencilOp)] _StencilOp ("Stencil Operation", Int) = 0
+		[Enum(UnityEngine.Rendering.StencilOp)] _StencilFail ("Stencil Fail", Int) = 0
+		[Enum(UnityEngine.Rendering.StencilOp)] _StencilZFail ("Stencil ZFail", Int) = 0
+	}
+
+	SubShader
+	{
+		Tags { "RenderType"="Opaque" "Queue" = "Geometry" }
+
+		Stencil
+		{
+			Ref [_Stencil]
+			ReadMask [_ReadMask]
+			WriteMask [_WriteMask]
+			Comp [_StencilComp]
+			Pass [_StencilOp]
+			Fail [_StencilFail]
+			ZFail [_StencilZFail]
+		}
+
+		Pass
+		{
+			...
+		}
+	}
 }
+
 ```
 
 ## References
 
-[[Enum(UnityEngine.Rendering.StencilOp)]](https://docs.unity3d.com/ScriptReference/Rendering.StencilOp.html)
+[StencilOp](https://docs.unity3d.com/ScriptReference/Rendering.StencilOp.html)
 ```
 public enum StencilOp
 {
@@ -47,7 +64,7 @@ public enum StencilOp
 }
 ```
 
-[[Enum(UnityEngine.Rendering.CompareFunction)]](https://docs.unity3d.com/ScriptReference/Rendering.CompareFunction.html)
+[CompareFunction](https://docs.unity3d.com/ScriptReference/Rendering.CompareFunction.html)
 ```
 public enum CompareFunction
 {
