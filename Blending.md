@@ -1,4 +1,4 @@
-[Unity Manual](https://docs.unity3d.com/Manual/SL-Blend.html)
+
 
 ![UI Blending shader inspector with dropdown enums](./images/uiBlendingShaderInspector.png)
 
@@ -33,7 +33,9 @@ Shader "ConfigurableShaders/UI Blending"
 
 ## References
 
-[BlendMode](https://docs.unity3d.com/ScriptReference/Rendering.BlendMode.html)
+### Blend Mode
+[Manual](https://docs.unity3d.com/Manual/SL-Blend.html)  
+[Enum](https://docs.unity3d.com/ScriptReference/Rendering.BlendMode.html)
 ```
 public enum BlendMode
 {
@@ -51,8 +53,11 @@ public enum BlendMode
 }
 ```
 
-
-[BlendOp](https://docs.unity3d.com/ScriptReference/Rendering.BlendOp.html) *(Mostly DX11.1 only)*
+### Blend Operation
+*(Mostly DX11.1 only)*  
+Right now this is just as a reference in here and not used, since it seems to be quite graphics driver specific.  
+[Manual](https://docs.unity3d.com/Manual/SL-Blend.html)  
+[Enum](https://docs.unity3d.com/ScriptReference/Rendering.BlendOp.html)
 ```
 public enum BlendOp
 {

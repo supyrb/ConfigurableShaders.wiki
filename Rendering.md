@@ -14,34 +14,39 @@ Shader "ConfigurableShaders/Rendering"
 		...
 
 		[Header(Rendering)]
-		[Enum(UnityEngine.Rendering.CullMode)] _Culling ("Culling", Int) = 2
+		_Offset("Offset", float) = 0
+		[Enum(UnityEngine.Rendering.CullMode)] _Culling ("Cull Mode", Int) = 2
 		[Enum(Off,0,On,1)] _ZWrite("ZWrite", Int) = 1
 		[Enum(UnityEngine.Rendering.CompareFunction)] _ZTest ("ZTest", Int) = 4
-		[Enum(None,0,Alpha,1,Red,8,Green,4,Blue,2,RGB,14,RGBA,15)] _ColorMask("Writing Color Mask", Int) = 15
+		[Enum(None,0,Alpha,1,Red,8,Green,4,Blue,2,RGB,14,RGBA,15)] _ColorMask("Color Mask", Int) = 15
 	}
 
 	SubShader
 	{
-		SubShader
+		Pass
 		{
-			Pass
-			{
-	      Tags { "RenderType"="Opaque" "Queue" = "Geometry" }
-	  		Cull [_Culling]
-	  		Offset [_Offset], [_Offset]
-	  		ZWrite [_ZWrite]
-	  		ZTest [_ZTest]
-	  		ColorMask [_ColorMask]
+			Tags { "RenderType"="Opaque" "Queue" = "Geometry" }
+			Cull [_Culling]
+			Offset [_Offset], [_Offset]
+			ZWrite [_ZWrite]
+			ZTest [_ZTest]
+			ColorMask [_ColorMask]
 
-				...
-			}
+			...
 		}
 	}
 }
 ```
 
 ## References
-[CullMode](https://docs.unity3d.com/ScriptReference/Rendering.CullMode.html)
+### Offset
+Changes the depth of a material relative to the camera. This way you can pull (negative) or push (positive) objects to the camera without changing their positions.  
+[Manual](https://docs.unity3d.com/Manual/SL-CullAndDepth.html)
+
+### Culling
+Decides which sides of a mesh a rendered.  
+[Manual](https://docs.unity3d.com/Manual/SL-CullAndDepth.html)  
+[Enum](https://docs.unity3d.com/ScriptReference/Rendering.CullMode.html)
 ```
 public enum CullMode
 {
@@ -51,7 +56,9 @@ public enum CullMode
 }
 ```
 
-ZWrite
+### ZWrite
+Toggles if an object should write to the depth buffer.  
+[Manual](https://docs.unity3d.com/Manual/SL-CullAndDepth.html)
 ```
 private enum ZWrite
 {
@@ -60,7 +67,10 @@ private enum ZWrite
 }
 ```
 
-[ColorWriteMask](https://docs.unity3d.com/ScriptReference/Rendering.ColorWriteMask.html)
+### ColorMask
+Defines what is being written in the color buffer. You can for example render nothing in the color buffer, but enable Zwriting to just render the shadow of an object without rendering the object to the color buffer.  
+[Manual](https://docs.unity3d.com/Manual/SL-CullAndDepth.html)  
+[Enum](https://docs.unity3d.com/ScriptReference/Rendering.ColorWriteMask.html)
 ```
 public enum ColorWriteMask
 {
@@ -72,8 +82,10 @@ public enum ColorWriteMask
 	All = 15
 }
 ```
-
-[CompareFunction (ZTest)](https://docs.unity3d.com/ScriptReference/Rendering.CompareFunction.html)
+### ZTest
+Defines the testing operation against the depth buffer to decide if an object should be rendered.  
+[Manual](https://docs.unity3d.com/Manual/SL-CullAndDepth.html)  
+[Enum](https://docs.unity3d.com/ScriptReference/Rendering.CompareFunction.html)
 ```
 public enum CompareFunction
 {
