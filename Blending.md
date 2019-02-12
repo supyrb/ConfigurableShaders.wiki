@@ -1,12 +1,10 @@
-
-
+Blending defines how the source (color input) and the destination (the current value in the color buffer) should be combined. Think of it as photoshop layers, but with less/strange blend modes. For a reference n how to use the blend modes check out [this post](https://forum.unity.com/threads/ui-shader-stencil-and-additive.452294/#post-3885904).
 ![UI Blending shader inspector with dropdown enums](./images/uiBlendingShaderInspector.png)
-
-[Shader File](../blob/master/Assets/Shaders/ConfigurableUiBlending.shader)
-
+[UI Shader File](../blob/master/Assets/Shaders/ConfigurableUi.shader)
 
 ## Usage
-```
+
+```shaderlab
 Shader "ConfigurableShaders/UI Blending"
 {
 	Properties
@@ -21,8 +19,8 @@ Shader "ConfigurableShaders/UI Blending"
 	{
 		Pass
 		{
-      Tags
-			{ "Queue"="Transparent"	"RenderType"="Transparent"}
+			Tags
+			{ "Queue"="Transparent" "RenderType"="Transparent"}
 			Blend [_BlendSrc] [_BlendDst]
 
 			...
@@ -36,20 +34,21 @@ Shader "ConfigurableShaders/UI Blending"
 ### Blend Mode
 [Manual](https://docs.unity3d.com/Manual/SL-Blend.html)  
 [Enum](https://docs.unity3d.com/ScriptReference/Rendering.BlendMode.html)
-```
+
+```c#
 public enum BlendMode
 {
-  Zero = 0,
-  One = 1,
-  DstColor = 2,
-  SrcColor = 3,
-  OneMinusDstColor = 4,
-  SrcAlpha = 5,
-  OneMinusSrcColor = 6,
-  DstAlpha = 7,
-  OneMinusDstAlpha = 8,
-  SrcAlphaSaturate = 9,
-  OneMinusSrcAlpha = 10
+	Zero = 0,
+	One = 1,
+	DstColor = 2,
+	SrcColor = 3,
+	OneMinusDstColor = 4,
+	SrcAlpha = 5,
+	OneMinusSrcColor = 6,
+	DstAlpha = 7,
+	OneMinusDstAlpha = 8,
+	SrcAlphaSaturate = 9,
+	OneMinusSrcAlpha = 10
 }
 ```
 
@@ -58,7 +57,8 @@ public enum BlendMode
 Right now this is just as a reference in here and not used, since it seems to be quite graphics driver specific.  
 [Manual](https://docs.unity3d.com/Manual/SL-Blend.html)  
 [Enum](https://docs.unity3d.com/ScriptReference/Rendering.BlendOp.html)
-```
+
+```c#
 public enum BlendOp
 {
 	Add = 0,

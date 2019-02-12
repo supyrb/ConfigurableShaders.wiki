@@ -1,12 +1,11 @@
-[Unity Manual](https://docs.unity3d.com/Manual/SL-CullAndDepth.html).
+With rendering you can define how an object is culled, if it writes to the depth buffer, what color channels it can write to the color buffer and more [Unity Manual](https://docs.unity3d.com/Manual/SL-CullAndDepth.html).
 
 ![Stencil shader inspector with dropdown enums](./images/renderingShaderInspector.png)
-
 [Shader File](../blob/master/Assets/Shaders/ConfigurableRendering.shader)
 
-
 ## Usage
-```
+
+```shaderlab
 Shader "ConfigurableShaders/Rendering"
 {
 	Properties
@@ -39,6 +38,7 @@ Shader "ConfigurableShaders/Rendering"
 ```
 
 ## References
+
 ### Offset
 Changes the depth of a material relative to the camera. This way you can pull (negative) or push (positive) objects to the camera without changing their positions.  
 [Manual](https://docs.unity3d.com/Manual/SL-CullAndDepth.html)
@@ -47,7 +47,8 @@ Changes the depth of a material relative to the camera. This way you can pull (n
 Decides which sides of a mesh a rendered.  
 [Manual](https://docs.unity3d.com/Manual/SL-CullAndDepth.html)  
 [Enum](https://docs.unity3d.com/ScriptReference/Rendering.CullMode.html)
-```
+
+```c#
 public enum CullMode
 {
 	Off = 0,
@@ -59,7 +60,8 @@ public enum CullMode
 ### ZWrite
 Toggles if an object should write to the depth buffer.  
 [Manual](https://docs.unity3d.com/Manual/SL-CullAndDepth.html)
-```
+
+```c#
 private enum ZWrite
 {
 	Off = 0,
@@ -71,7 +73,8 @@ private enum ZWrite
 Defines what is being written in the color buffer. You can for example render nothing in the color buffer, but enable Zwriting to just render the shadow of an object without rendering the object to the color buffer.  
 [Manual](https://docs.unity3d.com/Manual/SL-CullAndDepth.html)  
 [Enum](https://docs.unity3d.com/ScriptReference/Rendering.ColorWriteMask.html)
-```
+
+```c#
 public enum ColorWriteMask
 {
 	None = 0,
@@ -82,11 +85,13 @@ public enum ColorWriteMask
 	All = 15
 }
 ```
+
 ### ZTest
 Defines the testing operation against the depth buffer to decide if an object should be rendered.  
 [Manual](https://docs.unity3d.com/Manual/SL-CullAndDepth.html)  
 [Enum](https://docs.unity3d.com/ScriptReference/Rendering.CompareFunction.html)
-```
+
+```c#
 public enum CompareFunction
 {
 	Disabled = 0,
