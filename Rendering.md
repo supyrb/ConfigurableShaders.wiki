@@ -1,6 +1,6 @@
-With rendering you can define how an object is culled, if it writes to the depth buffer, what color channels it can write to the color buffer and more [Unity Manual](https://docs.unity3d.com/Manual/SL-CullAndDepth.html).
+With rendering you can define how an object is culled, if it writes to the depth buffer, what color channels it can write to the color buffer and more [Unity Manual](https://docs.unity3d.com/Manual/SL-CullAndDepth.html).  
 
-![Stencil shader inspector with dropdown enums](./images/renderingShaderInspector.png)
+![Stencil shader inspector with dropdown enums](./images/renderingShaderInspector.png)  
 [Shader File](../blob/master/Assets/Shaders/ConfigurableRendering.shader)
 
 ## Usage

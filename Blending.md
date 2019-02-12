@@ -1,5 +1,5 @@
-Blending defines how the source (color input) and the destination (the current value in the color buffer) should be combined. Think of it as photoshop layers, but with less/strange blend modes. For a reference n how to use the blend modes check out [this post](https://forum.unity.com/threads/ui-shader-stencil-and-additive.452294/#post-3885904).
-![UI Blending shader inspector with dropdown enums](./images/uiBlendingShaderInspector.png)
+Blending defines how the source (color input) and the destination (the current value in the color buffer) should be combined. Think of it as photoshop layers, but with less/strange blend modes. For a reference n how to use the blend modes check out [this post](https://forum.unity.com/threads/ui-shader-stencil-and-additive.452294/#post-3885904).  
+![UI Blending shader inspector with dropdown enums](./images/uiBlendingShaderInspector.png)  
 [UI Shader File](../blob/master/Assets/Shaders/ConfigurableUi.shader)
 
 ## Usage
