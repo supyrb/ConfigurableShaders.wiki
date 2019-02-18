@@ -1,5 +1,4 @@
-Blending defines how the source (color input) and the destination (the current value in the color buffer) should be combined. Think of it as photoshop layers, but with less/strange blend modes. You can find a breakdown of different modes on the wiki page [Blend Modes](./BlendModes)
-* 
+Blending defines how the source (color input) and the destination (the current value in the color buffer) should be combined. Think of it as photoshop layers, but with less/strange blend modes. You can find a breakdown of different modes on the wiki page [Blend Modes](./BlendModes)  
 ![UI Blending shader inspector with dropdown enums](./images/uiBlendingShaderInspector.png)  
 [UI Shader File](../blob/master/Shaders/ConfigurableUi.shader)
 
