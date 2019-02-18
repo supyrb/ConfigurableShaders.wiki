@@ -7,26 +7,36 @@ Source | Destination
 
 ## Most common Blend Modes
 
-Normal | Premultiplied | Additive | SoftAdditive | Multiplicative | 2xMultiplicative
---- | --- | --- | --- | --- | ---
-![Destination Texture](./images/BlendingExamples/00_NormalBlending.png) | ![Destination Texture](./images/BlendingExamples/01_PremultipliedAlphaBlending.png) | ![Destination Texture](./images/BlendingExamples/02_AdditiveBlending.png) | ![Destination Texture](./images/BlendingExamples/03_SoftAdditiveBlending.png) | ![Destination Texture](./images/BlendingExamples/04_MultiplicativeBlending.png) | ![Destination Texture](./images/BlendingExamples/05_2xMultiplicativeBlending.png)
+[Normal](#Normal) | [Premultiplied](#PremultipliedAlpha) | [Additive](Additive)
+--- | --- | ---
+![Destination Texture](./images/BlendingExamples/00_NormalBlending.png) | ![Destination Texture](./images/BlendingExamples/01_PremultipliedAlphaBlending.png) | ![Destination Texture](./images/BlendingExamples/02_AdditiveBlending.png)
 
-### Normal `SrcAlpha OneMinusSrcAlpha`
+[SoftAdditive](#SoftAdditive) | [Multiplicative](#Multiplicative) | [2xMultiplicative](#2xMultiplicative)
+--- | --- | ---
+![Destination Texture](./images/BlendingExamples/03_SoftAdditiveBlending.png) | ![Destination Texture](./images/BlendingExamples/04_MultiplicativeBlending.png) | ![Destination Texture](./images/BlendingExamples/05_2xMultiplicativeBlending.png)
+
+### Normal
+`SrcAlpha OneMinusSrcAlpha`
 ![Destination Texture](./images/BlendingExamples/00_NormalBlending.png)
 
-### PremultipliedAlpha `One OneMinusSrcAlpha`
+### PremultipliedAlpha
+`One OneMinusSrcAlpha`
 ![Destination Texture](./images/BlendingExamples/01_PremultipliedAlphaBlending.png)
 
-### Additive `One One`
+### Additive
+`One One`
 ![Destination Texture](./images/BlendingExamples/02_AdditiveBlending.png)
 
-### SoftAdditive `OneMinusDistColor One`
+### SoftAdditive
+`OneMinusDistColor One`
 ![Destination Texture](./images/BlendingExamples/03_SoftAdditiveBlending.png)
 
-### Multiplicative `DistColor Zero`
+### Multiplicative
+`DistColor Zero`
 ![Destination Texture](./images/BlendingExamples/04_MultiplicativeBlending.png)
 
-### 2xMultiplicative `DistColor SrcColor`
+### 2xMultiplicative
+`DistColor SrcColor`
 ![Destination Texture](./images/BlendingExamples/05_2xMultiplicativeBlending.png)
 
 ## Further Links
