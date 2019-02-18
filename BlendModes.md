@@ -7,11 +7,11 @@ Source | Destination
 
 ## Most common Blend Modes
 
-[Normal](#Normal) | [Premultiplied](#PremultipliedAlpha) | [Additive](Additive)
+[Normal](#normal) | [Premultiplied](#premultipliedalpha) | [Additive](additive)
 --- | --- | ---
 ![Destination Texture](./images/BlendingExamples/00_NormalBlending.png) | ![Destination Texture](./images/BlendingExamples/01_PremultipliedAlphaBlending.png) | ![Destination Texture](./images/BlendingExamples/02_AdditiveBlending.png)
 
-[SoftAdditive](#SoftAdditive) | [Multiplicative](#Multiplicative) | [2xMultiplicative](#2xMultiplicative)
+[SoftAdditive](#softadditive) | [Multiplicative](#multiplicative) | [2xMultiplicative](#2xmultiplicative)
 --- | --- | ---
 ![Destination Texture](./images/BlendingExamples/03_SoftAdditiveBlending.png) | ![Destination Texture](./images/BlendingExamples/04_MultiplicativeBlending.png) | ![Destination Texture](./images/BlendingExamples/05_2xMultiplicativeBlending.png)
 
