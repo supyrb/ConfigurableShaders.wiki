@@ -1,7 +1,7 @@
 Shaders can not only write in the color buffer (what the player sees) and the depth buffer (how far an object is away from the camera), they can also write in the stencil buffer. The stencil buffer is a separate buffer which won't be rendered in any way, but can be used to read and write values to change the rendering of other materials. Think of the stencil buffer as a greyscale image with 256 values. Normally every pixel has a value of 0 (black). Every material can read from that buffer and then decide what to do (including changing the stencil value). More on stencil operations in the [Manual](https://docs.unity3d.com/Manual/SL-Stencil.html).  
 
 ![Stencil shader inspector with dropdown enums](./images/stencilShaderInspector.png)  
-[Shader File](../blob/master/Shaders/ConfigurableStencil.shader)
+[Shader File](../blob/master/Shaders/Reference/ConfigurableStencil.shader)
 
 ## Usage
 
