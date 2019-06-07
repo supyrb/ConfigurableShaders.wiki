@@ -32,23 +32,23 @@ Source1 | Source2 | Destination
 ![Resulting Texture](./images/BlendingExamples/02_AdditiveBlending.png)
 
 ### SoftAdditive
-`OneMinusDistColor One` (Using Source1)
+`OneMinusDstColor One` (Using Source1)
 ![Resulting Texture](./images/BlendingExamples/03_SoftAdditiveBlending.png)
 
 ### Multiply
-`DistColor Zero` (Using Source1)
+`DstColor Zero` (Using Source1)
 ![Resulting Texture](./images/BlendingExamples/04_MultiplyBlending.png)
 
 ### 2xMultiply
-`DistColor SrcColor` (Using Source1)
+`DstColor SrcColor` (Using Source1)
 ![Resulting Texture](./images/BlendingExamples/05_2xMultiplyBlending.png)
 
 ### HighContrast
-`Zero DistColor` (Using Source2, darkens the image)
+`Zero DstColor` (Using Source2, darkens the image)
 ![Resulting Texture](./images/BlendingExamples/06_HighContrastBlending.png)
 
 ### InvertColors
-`OneMinusDistColor Zero` (Using Source2)
+`OneMinusDstColor Zero` (Using Source2)
 ![Resulting Texture](./images/BlendingExamples/07_InvertColors.png)
 
 ## Further Links
