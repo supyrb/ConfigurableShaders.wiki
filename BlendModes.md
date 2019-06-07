@@ -1,9 +1,9 @@
-When taking about blending there is always a mode for the `Source` and `Destination` pixel. `Source` is the data from the shader, `Destination` is the value in the color buffer (the data that is already written in the image).  
+When taking about blending there is always a mode for the `Source` and `Destination` pixel. `Source` is the data from the shader, `Destination` is the value in the color buffer (the data that is already written in the image).
 
 ## Input
 Source1 | Source2 | Destination
 --- | --- | ---
-![Source1 Texture](./images/BlendingExamples/Source1.png) | ![Source2 Texture](./images/BlendingExamples/Source2.png) | ![Destination Texture](./images/BlendingExamples/Destination.png)  
+![Source1 Texture](./images/BlendingExamples/Source1.png) | ![Source2 Texture](./images/BlendingExamples/Source2.png) | ![Destination Texture](./images/BlendingExamples/Destination.png)
 
 ## Common Blend Modes
 
@@ -15,41 +15,45 @@ Source1 | Source2 | Destination
 --- | --- | ---
 ![Resulting Texture](./images/BlendingExamples/03_SoftAdditiveBlending.png) | ![Resulting Texture](./images/BlendingExamples/04_MultiplyBlending.png) | ![Resulting Texture](./images/BlendingExamples/05_2xMultiplyBlending.png)
 
-[HighContrast](#highcontrast) | [InvertColors](#invertcolors)
---- | ---
-![Resulting Texture](./images/BlendingExamples/06_HighContrastBlending.png) | ![Resulting Texture](./images/BlendingExamples/07_InvertColors.png)
+[HighContrast](#highcontrast) | [InvertColors](#invertcolors) | [Colorize](#colorize)
+--- | --- | ---
+![Resulting Texture](./images/BlendingExamples/06_HighContrastBlending.png) | ![Resulting Texture](./images/BlendingExamples/07_InvertColors.png) | ![Resulting Texture](./images/BlendingExamples/08_Colorize.png)
 
 ### Normal
-`SrcAlpha OneMinusSrcAlpha` (Using Source1)
+`SrcAlpha OneMinusSrcAlpha` - Using Source1
 ![Resulting Texture](./images/BlendingExamples/00_NormalBlending.png)
 
 ### PremultipliedAlpha
-`One OneMinusSrcAlpha` (Using Source1)
+`One OneMinusSrcAlpha` - Using Source1
 ![Resulting Texture](./images/BlendingExamples/01_PremultipliedAlphaBlending.png)
 
 ### Additive
-`SrcAlpha One` (Using Source1)
+`SrcAlpha One` - Using Source1
 ![Resulting Texture](./images/BlendingExamples/02_AdditiveBlending.png)
 
 ### SoftAdditive
-`OneMinusDstColor One` (Using Source1)
+`OneMinusDstColor One` - Using Source1
 ![Resulting Texture](./images/BlendingExamples/03_SoftAdditiveBlending.png)
 
 ### Multiply
-`DstColor Zero` (Using Source1)
+`DstColor Zero` - Using Source1
 ![Resulting Texture](./images/BlendingExamples/04_MultiplyBlending.png)
 
 ### 2xMultiply
-`DstColor SrcColor` (Using Source1)
+`DstColor SrcColor` - Using Source1
 ![Resulting Texture](./images/BlendingExamples/05_2xMultiplyBlending.png)
 
 ### HighContrast
-`Zero DstColor` (Using Source2, darkens the image)
+`DstColor DstColor` - Using Source2, control brightness through Image(script) color
 ![Resulting Texture](./images/BlendingExamples/06_HighContrastBlending.png)
 
 ### InvertColors
-`OneMinusDstColor Zero` (Using Source2)
+`OneMinusDstColor Zero` - Using Source2
 ![Resulting Texture](./images/BlendingExamples/07_InvertColors.png)
+
+### Colorize
+`DstColor Zero` - Using Source2, control color through Image(script) color
+![Resulting Texture](./images/BlendingExamples/08_Colorize.png)
 
 ## Further Links
 * [Blending](./Blending)
