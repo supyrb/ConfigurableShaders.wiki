@@ -7,6 +7,7 @@ Showing the possibilities of unity's enum attribute in shaders.
 * [Rendering](./Rendering)
 * [Stencil](./Stencil)
 * [Blending](./Blending)
+* [Custom Property Drawers](./PropertyDrawers)
 
 ## Examples
 
