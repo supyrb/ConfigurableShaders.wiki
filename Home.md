@@ -1,9 +1,16 @@
 # Configurable Unity Shaders Documentation
 
-Showing the possibilities of unity's enum attribute in shaders.
+## Property References
 
-## Content
+Showing the possibilities of unity's enum attribute in shaders.
 
 * [Rendering](./Rendering)
 * [Stencil](./Stencil)
 * [Blending](./Blending)
+
+## Examples
+
+Use cases of the different shaders.
+
+* [UI Blend Modes](./BlendModes)
+* [Debug Shaders](./DebugShaders)
