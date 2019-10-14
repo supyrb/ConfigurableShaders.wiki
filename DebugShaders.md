@@ -15,6 +15,7 @@ This shader shows the normal data of an mesh, represented in world space. It is 
 `Configurable/Debug/Depth01`
 
 ![Depth01 Demo](./images/DebugShaders/Depth01Demo.gif)
+![Depth01 Material Mapping](./images/DebugShaders/Depth01MaterialMapping.gif)
 
 This Shader visualized the depth information of a mesh normalized in the near-far clipping planes of the camera. The shader allows remapping the relative range in order to support drawing more subtle depth changes in a subset of the camera frustum.
 
