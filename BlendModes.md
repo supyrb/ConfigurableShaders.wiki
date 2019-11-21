@@ -19,6 +19,10 @@ Source1 | Source2 | Destination
 --- | --- | ---
 ![Resulting Texture](./images/BlendingExamples/06_HighContrastBlending.png) | ![Resulting Texture](./images/BlendingExamples/07_InvertColors.png) | ![Resulting Texture](./images/BlendingExamples/08_Colorize.png)
 
+[Colorize2](#colorize2) | [Empty](#) | [Empty](#)
+--- | --- | ---
+![Resulting Texture](./images/BlendingExamples/09_Colorize2.png) | ![Empty Slot](./images/BlendingExamples/Source2.png) | ![Empty Slot](./images/BlendingExamples/Source2.png)
+
 ### Normal
 `SrcAlpha OneMinusSrcAlpha` - Using Source1
 ![Resulting Texture](./images/BlendingExamples/00_NormalBlending.png)
@@ -54,6 +58,11 @@ Source1 | Source2 | Destination
 ### Colorize
 `DstColor Zero` - Using Source2, control color through Image(script) color
 ![Resulting Texture](./images/BlendingExamples/08_Colorize.png)
+
+### Colorize2
+`OneMinusDstColor One` - Using Source2, control color through Image(script) color
+> Use `Alpha controls Brightness` to blend the effect through the alpha value
+![Resulting Texture](./images/BlendingExamples/09_Colorize2.png)
 
 ## Further Links
 * [Blending](./Blending)
