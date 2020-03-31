@@ -64,3 +64,12 @@ Input | Description
 Text | The text to show as a tooltip. Be aware that not all characters and not all words are allowed. The text is written without quotes.
 
 A tooltip for Material Properties. Be aware that not every word and character is allowed here.
+
+## Tooltip - MaterialProperty
+`[Ramp]`
+
+Supported Types | Description
+--- | ---
+Texture2D | Drws the texture 2D in a stretched preview to show the ramp/gradient of the texture in x direction.
+
+Draws a preview for ramp textures. Using this drawer immediately tells others in which direction the ramp happens (x direction) and that it will be used as a color ramp.
