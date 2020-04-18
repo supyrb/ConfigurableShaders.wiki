@@ -22,7 +22,7 @@ This Shader visualized the depth information of a mesh normalized in the near-fa
 * Near Clipping Plane distance = White
 * Far Clipping Plane distance = Black
 
-> The near/far clipping plane of hte game view camera is used, so the material will most probably show up as black in the scene view.
+> The near/far clipping plane of the game view camera is used, so the material will most probably show up as black in the scene view.
 
 ### Properties
 
@@ -30,3 +30,9 @@ This Shader visualized the depth information of a mesh normalized in the near-fa
 
 * Invert Depth: Invert the depth color so near objects get white and far objects get black.
 * Remap Depth: Change the color spectrum for black to white to a subset of the near far clipping plane.
+
+## VFace Shader ([Source](https://github.com/supyrb/ConfigurableShaders/blob/master/Shaders/Debug/VFace.shader))
+
+`Configurable/Debug/VFace`
+
+Shows in which direction a face is pointing at. By default the side pointing to the camera (Front Face) is red, while the side pointing away (Backface) is blue. VFace is an efficient way to get the information about the face direction supported for shader targets `>= 3.0`
