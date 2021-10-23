@@ -40,12 +40,14 @@ Shader "ConfigurableShaders/Rendering"
 ## References
 
 ### Offset
+
 Changes the depth of a material relative to the camera. This way you can pull (negative) or push (positive) objects to the camera without changing their positions.  
-[Manual](https://docs.unity3d.com/Manual/SL-CullAndDepth.html)
+[Manual](https://docs.unity3d.com/Manual/SL-Offset.html)
 
 ### Culling
+
 Decides which sides of a mesh a rendered.  
-[Manual](https://docs.unity3d.com/Manual/SL-CullAndDepth.html)  
+[Manual](https://docs.unity3d.com/Manual/SL-Cull.html)  
 [Enum](https://docs.unity3d.com/ScriptReference/Rendering.CullMode.html)
 
 ```c#
@@ -58,8 +60,9 @@ public enum CullMode
 ```
 
 ### ZWrite
+
 Toggles if an object should write to the depth buffer.  
-[Manual](https://docs.unity3d.com/Manual/SL-CullAndDepth.html)
+[Manual](https://docs.unity3d.com/Manual/SL-ZWrite.html)
 
 ```c#
 private enum ZWrite
@@ -70,8 +73,9 @@ private enum ZWrite
 ```
 
 ### ColorMask
-Defines what is being written in the color buffer. You can for example render nothing in the color buffer, but enable Zwriting to just render the shadow of an object without rendering the object to the color buffer.  
-[Manual](https://docs.unity3d.com/Manual/SL-CullAndDepth.html)  
+
+Defines what is being written in the color buffer. You can for example render nothing in the color buffer, but enable z-writing to just render the shadow of an object without rendering the object to the color buffer.  Be aware, that optimizing shaders to write to RGB instead of RGBA can lead to [performance degradation](https://answers.unity.com/questions/9653/why-do-zwrite-ztest-and-colormask-simplifications.html) (also [Unity Manual](https://docs.unity3d.com/Documentation/Manual/SL-ShaderPerformance.html)).
+[Manual](https://docs.unity3d.com/Manual/SL-ColorMask.html)  
 [Enum](https://docs.unity3d.com/ScriptReference/Rendering.ColorWriteMask.html)
 
 ```c#
@@ -87,8 +91,9 @@ public enum ColorWriteMask
 ```
 
 ### ZTest
+
 Defines the testing operation against the depth buffer to decide if an object should be rendered.  
-[Manual](https://docs.unity3d.com/Manual/SL-CullAndDepth.html)  
+[Manual](https://docs.unity3d.com/Manual/SL-ZTest.html)  
 [Enum](https://docs.unity3d.com/ScriptReference/Rendering.CompareFunction.html)
 
 ```c#
